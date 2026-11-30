@@ -1,4 +1,6 @@
-# LootEntryTransformer
+---
+title: LootEntryTransformer
+---
 
 `LootEntryTransformer` allows you to modify, replace or remove loot entries inside a loot table. It adds multiple functions to fit the needs of different use-cases.
 

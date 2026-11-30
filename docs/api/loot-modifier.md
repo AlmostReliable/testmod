@@ -1,4 +1,6 @@
-# Loot Modifier
+---
+title: Loot Modifier
+---
 
 Loot modifiers offers different actions which can be applied like adding loot, replacing it or even modify it. On this section you will find different actions you can use.
 

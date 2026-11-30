@@ -1,4 +1,6 @@
-# Range
+---
+title: Range
+---
 
 While working with LootJS we often need to specify a range between two values. For these cases we have `Range`. When a function requires a `Range` we can easily rely on automatically type wrapping by passing directly a `number` or `number[]` to the function.
 

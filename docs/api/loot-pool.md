@@ -1,4 +1,6 @@
-# LootPool
+---
+title: LootPool
+---
 
 `LootPool` is used to define what items should be dropped through specific actions. It helps to group up loot in loot tables by using multiple different pools.
 

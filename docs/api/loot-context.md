@@ -1,4 +1,6 @@
-# LootContext
+---
+title: LootContext
+---
 
 A loot context contains all information of the current rolled loot table. You can retrieve information about the block which was destroyed, the entity which was killed, etc.
 

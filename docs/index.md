@@ -1,4 +1,6 @@
-# Getting Started
+---
+title: Getting Started
+---
 
 > [!WARNING]
 > This wiki is for LootJS for Minecraft 1.21+ and above. For previous versions, please refer to the [old wiki](https://github.com/AlmostReliable/lootjs/wiki). Everything in this wiki is not compatible with older versions of LootJS.

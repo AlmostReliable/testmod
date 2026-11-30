@@ -1,4 +1,6 @@
-# ItemFilter
+---
+title: ItemFilter
+---
 
 Item filters are an essential utility in LootJS for filtering how items should be handled. It's mostly used when removing items or if we want to match specific conditions e. g the main hand of the player.
 

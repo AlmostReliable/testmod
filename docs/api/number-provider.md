@@ -1,4 +1,6 @@
-# NumberProvider
+---
+title: NumberProvider
+---
 
 `NumberProvider`s are used in loot tables to create a random number depending on the loot context. Minecraft itself offers three number providers, but mods can add their own.
 

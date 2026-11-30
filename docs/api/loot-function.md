@@ -1,4 +1,6 @@
-# Functions
+---
+title: Functions
+---
 
 While loot functions can be used in different ways, from now on the examples on this page will shown with `LootEntries` but they can easily be used in other places.
 

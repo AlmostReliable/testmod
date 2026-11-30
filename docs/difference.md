@@ -1,4 +1,6 @@
-# `LootJS.lootTables` and `LootJS.modifiers`
+---
+title: "`LootJS.lootTables` and `LootJS.modifiers`"
+---
 
 LootJS offers the two main events `LootJS.lootTables()` and `LootJS.modifiers()`.
 

@@ -1,4 +1,6 @@
-# LootEntry
+---
+title: LootEntry
+---
 
 Loot entries are used to create outcome items in loot tables. They are separated into different types of entries.
 

@@ -1,4 +1,6 @@
-# Modify your first loot table
+---
+title: Modify your first loot table
+---
 
 Let's get started with modifying your first loot table. LootJS offers different functions you can use for that. You will be able to add, remove or even just change the weight of an item in the loot table. Before starting make sure to have a basic knowledge on how loot tables work, check out the [minecraft wiki](https://minecraft.wiki/w/Loot_table) for that.
 

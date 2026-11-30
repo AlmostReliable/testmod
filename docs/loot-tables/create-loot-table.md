@@ -1,4 +1,6 @@
-# Create a loot table
+---
+title: Create a loot table
+---
 
 With LootJS you can simply create your own loot tables. Please note, that depending on what type of loot table you create it will not be automatically be triggered.
 

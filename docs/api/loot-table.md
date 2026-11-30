@@ -1,4 +1,6 @@
-# LootTable
+---
+title: LootTable
+---
 
 Loot tables are used dictate what items should be dropped through specific actions.
 

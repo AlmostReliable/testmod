@@ -1,4 +1,6 @@
-# Loot Modification Event
+---
+title: Loot Modification Event
+---
 
 Event is used to create loot modifiers which are applied when a loot table is rolled. This allows us to work directly with the items generated and modify them.
 

@@ -1,4 +1,6 @@
-# Loot Table Event
+---
+title: Loot Table Event
+---
 
 This event allows you to modify loot tables directly. To read more about the differences between the two main events, check out the [event difference page](../difference).
 
